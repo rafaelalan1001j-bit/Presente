@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Rafael & Adrya - Nosso Amor</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to bottom, #ffe6ea, #fff);
+      color: #333;
+    }
+    header {
+      text-align: center;
+      padding: 60px 20px 30px;
+      background-color: #ff99b6;
+      color: white;
+    }
+    header h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+    header p {
+      font-size: 1.2em;
+    }
+    section {
+      padding: 30px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      color: #c2185b;
+      margin-top: 20px;
+    }
+    .galeria {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .galeria img {
+      width: 100%;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .video {
+      text-align: center;
+      margin: 40px 0;
+    }
+    .video video {
+      width: 100%;
+      max-width: 700px;
+      border-radius: 15px;
+    }
+    .mensagem {
+      background-color: #fff0f6;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+      margin-top: 30px;
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #ff99b6;
+      color: white;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Rafael 💖 Adrya</h1>
+  <p>8 meses de amor - 15 de abril de 2025</p>
+</header>
+
+<section>
+  <h2>Nossa História</h2>
+  <p>Tudo começou com um sorriso, um olhar tímido... e agora estamos aqui, comemorando 8 meses de amor, parceria e carinho. Cada momento ao seu lado é um capítulo lindo da nossa história. Que venham muitos mais! 💑</p>
+</section>
+
+<section>
+  <h2>Nossas Lembranças</h2>
+  <div class="galeria">
+    <img src="IMG-20250415-WA0189.jpg" alt="Foto 1" />
+    <img src="IMG-20250415-WA0179.jpg" alt="Foto 2" />
+    <img src="IMG-20250415-WA0184.jpg" alt="Foto 3" />
+    <img src="IMG-20250415-WA0193.jpg" alt="Foto 4" />
+  </div>
+</section>
+
+<section class="video">
+  <h2>Nosso Vídeo</h2>
+  <video controls>
+    <source src="VID-20250415-WA0023.mp4" type="video/mp4">
+    Seu navegador não suporta vídeo.
+  </video>
+</section>
+
+<section class="mensagem">
+  <h2>Palavras do Coração</h2>
+  <p>Adrya, você é meu presente mais lindo, minha companheira e meu porto seguro. Obrigado por me fazer tão feliz nesses 8 meses. Que a nossa história continue sendo escrita com amor, risadas e muitos sonhos juntos. Te amo! 💘</p>
+</section>
+
+<footer>
+  <p>Feito com todo amor por Rafael 💕</p>
+</footer>
+
+<!-- Música especial -->
+<!-- YouTube não funciona com autoplay direto, então aqui vai uma dica: -->
+<section style="text-align: center; margin: 40px 0;">
+  <h2>Nossa música 🎶</h2>
+  <iframe width="360" height="215" src="https://www.youtube.com/embed/lp-EO5I60KA?autoplay=1&loop=1&playlist=lp-EO5I60KA" 
+    title="YouTube video player" frameborder="0"
+    allow="autoplay; encrypted-media" allowfullscreen>
+  </iframe>
+</section>
+
+</body>
+</html>
